@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://techegyptian.github.io/maktabti/sitemap.xml
